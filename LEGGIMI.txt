@@ -1,0 +1,24 @@
+DRUMFLOW v1 — app web gratuita, nessuna libreria esterna
+
+INSTALLAZIONE GITHUB PAGES
+1. Estrai lo ZIP. Crea un nuovo repository pubblico su GitHub (es. DrumFlow).
+2. Carica tutti i file estratti direttamente nella radice del repository, non in una cartella.
+3. Settings > Pages > Deploy from a branch > main > / (root) > Save.
+4. Apri l'indirizzo HTTPS mostrato da GitHub Pages. Su Android/Chrome usa il menu > Installa app o Aggiungi a schermata Home. Su iOS Safari usa Condividi > Aggiungi alla schermata Home.
+5. La prima visita richiede rete; dopo l'installazione del service worker l'app può funzionare offline.
+
+PROMEMORIA
+Impostazioni > orario > Attiva promemoria nell'app. Con app chiusa il browser non garantisce l'esecuzione dei timer. Per un avviso a telefono bloccato, scarica il file ICS in Impostazioni, importalo nel calendario del telefono e verifica che l'evento sia ricorrente e abbia un avviso attivo. Se cambi orario elimina il vecchio evento prima di importarne uno nuovo.
+
+ALLENAMENTO
+Sessioni da 3, 5 o 10 minuti di pratica (3 blocchi), più demo e conteggio iniziale. Usa una superficie adatta, piedi sul pavimento oppure pedali opzionali. Modalità guidata: verifica tu la tecnica, rispetta le mani e i piedi. Modalità microfono: misura solo i tempi dei colpi; cuffie consigliate per evitare che il metronomo venga rilevato. Regola sensibilità e latenza in Impostazioni. Il rilevamento è sperimentale: rumori, microfono, sistema operativo e colpi rapidi possono falsare le misure. Non registra audio. La modalità tocco non sblocca le tappe tecniche. Non usare superfici fragili, non continuare se senti dolore. Per trasferire le abilità a un kit vero serve esercizio su quel materiale.
+
+PROGRESSI
+Salvati localmente, anche dopo chiusura, salvo cancellazione dei dati del browser. Esporta/importa il backup JSON per migrare dispositivo. XP e avatar sono incoraggiamenti, non misure scientifiche di dopamina o competenza.
+
+FONTI DIDATTICHE
+PAS International Drum Rudiments: https://pas.org/rudiments/
+Drum training induces long-term plasticity (2020): https://doi.org/10.1038/s41598-020-65877-2
+Blocked vs interleaved practice (2016): https://doi.org/10.3389/fpsyg.2016.01251
+Gamification meta-analysis (2024): https://doi.org/10.1007/s11423-023-10337-7
+PWA e notifiche: https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Guides/Offline_and_background_operation
